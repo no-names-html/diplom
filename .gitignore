@@ -1,0 +1,16 @@
+.DS_Store
+.claude/
+examples/
+start_backend.sh
+start_robots.sh
+Схеми/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Backend & Robots
+backend/__pycache__/
+backend/venv/
+robots/__pycache__/
+robots/venv/
